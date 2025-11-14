@@ -60,6 +60,3 @@ Sugestões de melhorias incluem adicionar mais elementos (como nuvens ou planeta
 
 Este projeto é de código aberto e pode ser usado livremente para fins educacionais ou pessoais. Não há licença específica atribuída; sinta-se à vontade para modificar e distribuir.
 
-## Autor
-
-Projeto criado por [Seu Nome ou Usuário]. Para dúvidas ou sugestões, entre em contato via [email ou issue no repositório].
